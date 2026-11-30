@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 22 Q16 6 30 22' stroke='%235c4033' stroke-width='3' fill='none'/%3E%3Crect x='2' y='21' width='28' height='3' fill='%238a5a36'/%3E%3C/svg%3E" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>廊桥守桥人 · 闽浙木拱廊桥</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="title-block">
+          <h1>廊桥守桥人</h1>
+          <p id="subtitle">闽浙山区 · 木拱廊桥 · 一年二十四圩</p>
+        </div>
+        <div class="status-chips" id="statusChips"></div>
+      </header>
+      <div class="scene-wrap">
+        <div id="pixi-stage"></div>
+        <div id="alarmBanner" class="alarm-banner" hidden></div>
+      </div>
+      <nav class="tabs" id="tabs">
+        <button class="tab active" data-tab="queue">过桥队伍</button>
+        <button class="tab" data-tab="force">桥身受力</button>
+        <button class="tab" data-tab="ledger">修桥账本</button>
+      </nav>
+      <main class="panels">
+        <section class="panel active" data-panel="queue" id="panelQueue"></section>
+        <section class="panel" data-panel="force" id="panelForce"></section>
+        <section class="panel" data-panel="ledger" id="panelLedger"></section>
+      </main>
+      <footer class="footer">
+        老人讲：桥怕的是一群重东西挤在一处。中段吃劲最大，拱脚怕推。受潮虫蛀，先降的是桥的底气。
+      </footer>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
